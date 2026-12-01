@@ -1,0 +1,25 @@
+{
+  "evaluation": "in-sample training metrics only; no held-out validation or test set",
+  "training": {
+    "cancer_risk_accuracy": 0.9090364575386047,
+    "cancer_risk_auc": 0.9651485681533813,
+    "cancer_risk_loss": 0.20742613077163696,
+    "diagnosis_accuracy": 0.8501248359680176,
+    "diagnosis_loss": 0.3994807302951813,
+    "loss": 0.6069449782371521
+  },
+  "class_names": [
+    "akiec",
+    "bcc",
+    "bkl",
+    "df",
+    "mel",
+    "nv",
+    "vasc"
+  ],
+  "split_sizes": {
+    "train": 10015,
+    "validation": 0,
+    "test": 0
+  }
+}

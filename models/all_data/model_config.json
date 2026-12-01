@@ -1,0 +1,21 @@
+{
+  "class_names": [
+    "akiec",
+    "bcc",
+    "bkl",
+    "df",
+    "mel",
+    "nv",
+    "vasc"
+  ],
+  "image_size": 224,
+  "input_scale": "0_to_255",
+  "architecture": "MobileNetV2",
+  "cancer_associated_classes": [
+    "akiec",
+    "bcc",
+    "mel"
+  ],
+  "cancer_threshold": 0.5,
+  "trained_on_all_data": true
+}
